@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+
+# Build outputs
+bin/
+obj/
+
+# NuGet
+*.nupkg
+packages/
+
+# Windows
+Thumbs.db
+Desktop.ini
